@@ -73,6 +73,8 @@ See [Security](./docs/guide/security.md) for the threat model, the checks, the l
 # Get Started
 Read the documentation at **https://acidgorgon.github.io/Current/**: start with [installation](https://acidgorgon.github.io/Current/guide/installation), then [getting started](https://acidgorgon.github.io/Current/guide/getting-started) and the [schema language reference](https://acidgorgon.github.io/Current/reference/schema). Coming from Blink? See [Migrating from Blink](https://acidgorgon.github.io/Current/guide/migrating-from-blink).
 
+Lessons from real game integrations (gotchas, decisions, open issues): [docs/LESSONS.md](./docs/LESSONS.md).
+
 The site's source is in [docs/](./docs) (VitePress): `cd docs && npm ci && npm run docs:dev`.
 
 # Credits
